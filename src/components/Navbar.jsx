@@ -10,7 +10,7 @@ const Navbar = () => {
             <nav className="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm" style={{ position: 'sticky', top: 0, width: '100%', zIndex: 1000, backgroundColor: 'rgba(255,255,255,0.98)', borderBottom: '1px solid #eee' }}>
                 <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: '160px' }}>
                     <a href="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        <img src="/images/logo_v4_final.png" alt="Magnolia Arts Studio" style={{ height: '140px', objectFit: 'contain' }} />
+                        <img src="/images/logo_v5_bold.png" alt="Magnolia Arts Studio" style={{ height: '140px', objectFit: 'contain' }} />
                     </a>
 
                     {/* Desktop Menu */}

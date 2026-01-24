@@ -27,4 +27,4 @@ def remove_background(input_path, output_path):
         print(f"Error: {e}")
 
 if __name__ == "__main__":
-    remove_background("public/images/logo_ref_v4.png", "public/images/logo_v4_final.png")
+    remove_background("public/images/logo_ref_v5.png", "public/images/logo_v5_bold.png")
