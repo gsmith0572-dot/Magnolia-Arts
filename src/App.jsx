@@ -24,9 +24,6 @@ const Footer = () => (
         <div style={{ flex: 1, minWidth: '280px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '15px', marginBottom: '1.5rem' }}>
             <img src="/images/logo_v4_final.png" alt="Logo" style={{ height: '110px', filter: 'invert(1)' }} />
-            <h3 style={{ fontSize: '1.8rem', color: 'white', fontFamily: 'var(--font-heading)', margin: 0, whiteSpace: 'nowrap' }}>
-              Magnolia Arts Studio
-            </h3>
           </div>
           <p style={{ opacity: 0.8, lineHeight: '1.8' }}>
             A studio for every artist. From first-time painters to expert potters, we provide the space and tools for your imagination to bloom.
