@@ -23,7 +23,7 @@ const Footer = () => (
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', justifyContent: 'space-between' }}>
         <div style={{ flex: 1, minWidth: '280px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '15px', marginBottom: '1.5rem' }}>
-            <img src="/images/logo_cleaned.png" alt="Logo" style={{ height: '70px', filter: 'invert(1)' }} />
+            <img src="/images/logo_v4_final.png" alt="Logo" style={{ height: '110px', filter: 'invert(1)' }} />
             <h3 style={{ fontSize: '1.8rem', color: 'white', fontFamily: 'var(--font-heading)', margin: 0, whiteSpace: 'nowrap' }}>
               Magnolia Arts Studio
             </h3>
