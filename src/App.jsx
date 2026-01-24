@@ -23,8 +23,7 @@ const Footer = () => (
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', justifyContent: 'space-between' }}>
         <div style={{ flex: 1, minWidth: '280px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '15px', marginBottom: '1.5rem' }}>
-            {/* Inverting colors to make the black text white for the dark footer */}
-            <img src="/images/logo_processed.png" alt="Logo" style={{ height: '100px', filter: 'invert(1)' }} />
+            <img src="/images/logo_black_bg.png" alt="Logo" style={{ height: '70px', mixBlendMode: 'screen', filter: 'brightness(1.2) contrast(1.2)' }} />
             <h3 style={{ fontSize: '1.8rem', color: 'var(--color-light)', fontFamily: 'var(--font-heading)', margin: 0 }}>
               Magnolia <span style={{ color: 'var(--color-secondary)' }}>Arts Studio</span>
             </h3>

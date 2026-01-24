@@ -21,12 +21,8 @@ const Hero = () => (
                 transition={{ duration: 1 }}
                 style={{ marginBottom: '0.5rem' }}
             >
-                {/* Using CSS multiply/screen to handle logo transparency if it has background */}
-                <img
-                    src="/images/logo_processed.png"
-                    alt="Magnolia Arts Studio"
-                    style={{ height: '280px', filter: 'invert(1)' }}
-                />
+                {/* Logo removed from Hero as requested */}
+                <div style={{ height: '20px' }}></div>
             </motion.div>
 
             <motion.p
