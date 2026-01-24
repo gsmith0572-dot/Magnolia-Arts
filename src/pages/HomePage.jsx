@@ -23,9 +23,9 @@ const Hero = () => (
             >
                 {/* Using CSS multiply/screen to handle logo transparency if it has background */}
                 <img
-                    src="/images/logo_final.png"
+                    src="/images/logo_processed.png"
                     alt="Magnolia Arts Studio"
-                    style={{ height: '220px', filter: 'brightness(1.2) contrast(1.2)' }}
+                    style={{ height: '280px', filter: 'invert(1)' }}
                 />
             </motion.div>
 
@@ -88,26 +88,7 @@ const HomePage = () => {
             <Hero />
 
             {/* Paint Your Own Pottery - Moved here as requested */}
-            <Section id="pottery" title="Paint Your Own Pottery" bgString="var(--color-light)">
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', alignItems: 'center' }}>
-                    <div style={{ flex: 1, minWidth: '280px' }}>
-                        <img src="/images/shop.png" alt="PYOP" style={{ borderRadius: '24px', width: '100%', boxShadow: '0 20px 40px rgba(0,0,0,0.15)' }} />
-                    </div>
-                    <div style={{ flex: 1, minWidth: '280px' }}>
-                        <h3 style={{ fontSize: '2.2rem', marginBottom: '1.5rem', color: 'var(--color-primary)' }}>Create. Paint. Enjoy.</h3>
-                        <p style={{ marginBottom: '1.5rem', fontSize: '1.2rem', color: '#555' }}>
-                            Walk in anytime to choose from our wide selection of ready-to-paint pottery. Whether it's a mug for your morning coffee or a plate for a loved one, we provide the paint, brushes, and glazing.
-                        </p>
-                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', marginBottom: '2rem' }}>
-                            <div style={{ display: 'flex', gap: '10px', alignItems: 'center', minWidth: '140px' }}><div style={{ width: 10, height: 10, borderRadius: '50%', background: 'var(--color-secondary)' }}></div> No Appointment Needed</div>
-                            <div style={{ display: 'flex', gap: '10px', alignItems: 'center', minWidth: '140px' }}><div style={{ width: 10, height: 10, borderRadius: '50%', background: 'var(--color-secondary)' }}></div> All Ages Welcome</div>
-                            <div style={{ display: 'flex', gap: '10px', alignItems: 'center', minWidth: '140px' }}><div style={{ width: 10, height: 10, borderRadius: '50%', background: 'var(--color-secondary)' }}></div> Kiln Fired On-Site</div>
-                            <div style={{ display: 'flex', gap: '10px', alignItems: 'center', minWidth: '140px' }}><div style={{ width: 10, height: 10, borderRadius: '50%', background: 'var(--color-secondary)' }}></div> Hundreds of Pieces</div>
-                        </div>
-                        <Link to="/pottery" className="btn btn-primary">Learn More</Link>
-                    </div>
-                </div>
-            </Section>
+
 
             <Section id="classes" title="Our Studios & Classes">
                 <p className="text-center" style={{ maxWidth: '700px', margin: '-2rem auto 4rem auto', fontSize: '1.2rem', color: '#666' }}>
