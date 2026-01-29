@@ -23,7 +23,7 @@ const Footer = () => (
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', justifyContent: 'space-between' }}>
         <div style={{ flex: 1, minWidth: '280px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '15px', marginBottom: '1.5rem' }}>
-            <img src="/images/logo_v7_final.png" alt="Logo" style={{ height: '110px', filter: 'invert(1)' }} />
+            <img src="/images/logo_v7_final.png" alt="Logo" style={{ height: '90px', filter: 'invert(1)' }} />
           </div>
           <p style={{ opacity: 0.8, lineHeight: '1.8' }}>
             A studio for every artist. From first-time painters to expert potters, we provide the space and tools for your imagination to bloom.
